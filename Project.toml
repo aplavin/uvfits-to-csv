@@ -1,0 +1,5 @@
+[deps]
+QuackIO = "7b8617ff-c43a-4c37-a28b-ad5a1791f8ae"
+Uncertain = "b33f403f-199b-472b-b9d0-1cd2092892d0"
+Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
+VLBIFiles = "c1ebf4c8-f9d4-409a-8daf-7009448f4e6e"
